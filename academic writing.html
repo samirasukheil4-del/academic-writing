@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Advanced Academic Writing | Tanzania Secondary & ASCEE Prep</title>
+    <!-- Google Fonts for modern, clean typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 (free icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f0f7f0;
+            font-family: 'Inter', sans-serif;
+            color: #1e2a1e;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        /* main container */
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+
+        /* header & tanzania theme */
+        .hero {
+            background: linear-gradient(135deg, #0b3d0b 0%, #1c6e1c 100%);
+            color: white;
+            padding: 2rem 2rem 2rem 2rem;
+            border-radius: 2rem;
+            margin-bottom: 2.5rem;
+            box-shadow: 0 20px 30px -12px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            letter-spacing: -0.3px;
+            font-family: 'Merriweather', serif;
+        }
+        .hero h1 i {
+            margin-right: 12px;
+            color: #ffdd88;
+        }
+        .hero p {
+            font-size: 1.1rem;
+            margin-top: 1rem;
+            opacity: 0.9;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .tanzania-badge {
+            background: #e9b741;
+            display: inline-block;
+            padding: 0.3rem 1rem;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #1e3a1e;
+            margin-top: 1rem;
+        }
+
+        /* grid / card layout */
+        .grid-2col {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        .card {
+            background: white;
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 20px rgba(0,20,0,0.05);
+            padding: 1.6rem 1.8rem;
+            transition: transform 0.2s ease, box-shadow 0.2s;
+            border: 1px solid #e0f0e0;
+        }
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 28px -8px rgba(0,32,0,0.12);
+        }
+        .card h2 {
+            font-size: 1.75rem;
+            font-weight: 600;
+            border-left: 6px solid #2b7e2b;
+            padding-left: 1rem;
+            margin-bottom: 1.2rem;
+            color: #1c4d1c;
+            font-family: 'Merriweather', serif;
+        }
+        .card h3 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin: 1rem 0 0.5rem 0;
+            color: #2b6e2b;
+        }
+        .feature-list, .example-list {
+            list-style: none;
+            padding-left: 0;
+        }
+        .feature-list li, .example-list li {
+            margin-bottom: 0.8rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+        .feature-list li i, .example-list li i {
+            color: #2b7e2b;
+            font-size: 1.2rem;
+            margin-top: 0.2rem;
+            min-width: 24px;
+        }
+        .accent-bg {
+            background: #fef9e6;
+            border-left: 4px solid #e9b741;
+            padding: 1rem;
+            border-radius: 1rem;
+            margin: 1rem 0;
+        }
+
+        /* format section preview */
+        .format-example {
+            background: #fcf8e8;
+            border-radius: 1rem;
+            padding: 1.2rem;
+            font-family: 'Merriweather', serif;
+            box-shadow: inset 0 0 0 1px #e7e0c5, 0 4px 12px rgba(0,0,0,0.03);
+        }
+        .format-title {
+            font-weight: 700;
+            font-size: 1.4rem;
+            border-bottom: 2px solid #2b7e2b;
+            display: inline-block;
+            margin-bottom: 0.75rem;
+        }
+        .paper-meta {
+            font-size: 0.85rem;
+            color: #4a5b4a;
+            margin-bottom: 1rem;
+        }
+        blockquote {
+            background: #eef5ee;
+            padding: 0.8rem 1.2rem;
+            border-radius: 12px;
+            margin: 1rem 0;
+            font-style: italic;
+            border-left: 3px solid #2b7e2b;
+        }
+
+        /* questions section (ASCEE style) */
+        .questions-section {
+            background: #eaf4ea;
+            border-radius: 1.8rem;
+            padding: 1.8rem;
+            margin-top: 2rem;
+        }
+        .questions-section h2 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #1b4d1b;
+            border-bottom: 3px solid #e9b741;
+            display: inline-block;
+            margin-bottom: 1.4rem;
+        }
+        .question-item {
+            background: white;
+            border-radius: 1.2rem;
+            padding: 1rem 1.4rem;
+            margin-bottom: 1rem;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+            transition: all 0.2s;
+            border: 1px solid #cde2cd;
+        }
+        .question-number {
+            font-weight: 800;
+            background: #1c6e1c;
+            color: white;
+            display: inline-block;
+            width: 28px;
+            height: 28px;
+            text-align: center;
+            line-height: 28px;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            margin-right: 12px;
+        }
+        .question-text {
+            font-weight: 600;
+            font-size: 1rem;
+            color: #1e2a1e;
+        }
+        .question-hint {
+            margin-left: 40px;
+            font-size: 0.85rem;
+            color: #4f6b4f;
+            margin-top: 0.4rem;
+            border-left: 2px solid #e9b741;
+            padding-left: 12px;
+        }
+
+        hr {
+            margin: 2rem 0;
+            border: 0;
+            height: 2px;
+            background: linear-gradient(to right, #c8e0c8, transparent);
+        }
+
+        footer {
+            margin-top: 2rem;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #4f694f;
+            padding: 1.2rem;
+        }
+        @media (max-width: 700px) {
+            .container { padding: 1.2rem; }
+            .hero h1 { font-size: 1.7rem; }
+            .card h2 { font-size: 1.5rem; }
+        }
+        button.copy-btn {
+            background: #e9b741;
+            border: none;
+            padding: 6px 14px;
+            border-radius: 30px;
+            font-weight: 500;
+            font-size: 0.7rem;
+            cursor: pointer;
+            margin-top: 8px;
+            color: #1e3a1e;
+        }
+        button.copy-btn:hover {
+            background: #d4a02e;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="hero">
+        <h1><i class="fas fa-pen-fancy"></i> Advanced Academic Writing</h1>
+        <p>Master the art of scholarly expression | Aligned with Tanzanian Secondary & ASCEE Examination Standards</p>
+        <div class="tanzania-badge"><i class="fas fa-flag-checkered"></i> Tanzania | Advanced Level Competence</div>
+    </div>
+
+    <!-- 2 columns: Definition & Features -->
+    <div class="grid-2col">
+        <!-- DEFINITION CARD -->
+        <div class="card">
+            <h2><i class="fas fa-book-open"></i> Definition</h2>
+            <p style="margin-bottom: 1rem; font-size:1.05rem;"><strong>Academic writing</strong> is a formal, structured, and evidence-based style of writing used in universities, colleges, and scholarly publications. It aims to communicate complex ideas clearly, logically, and precisely, relying on credible sources and objective tone.</p>
+            <div class="accent-bg">
+                <i class="fas fa-graduation-cap" style="margin-right: 8px;"></i> <strong>Tanzanian context:</strong> In Tanzanian advanced education (Forms 5–6 and tertiary), academic writing includes essays, research proposals, term papers, and critical analyses that follow international standards while addressing local and global issues.
+            </div>
+            <p style="margin-top: 0.8rem;">Unlike creative or journalistic writing, academic writing avoids colloquialisms, emotional language, and unsubstantiated claims. It builds arguments step by step, with proper citations and a clear thesis.</p>
+        </div>
+
+        <!-- FEATURES OF ACADEMIC WRITING -->
+        <div class="card">
+            <h2><i class="fas fa-chalkboard-teacher"></i> Key Features</h2>
+            <ul class="feature-list">
+                <li><i class="fas fa-check-circle"></i> <strong>Formality:</strong> Elevated vocabulary, no slang or contractions (e.g., "cannot" instead of "can't").</li>
+                <li><i class="fas fa-check-circle"></i> <strong>Objectivity:</strong> Focus on facts and evidence, not personal feelings. Uses third-person perspective predominantly.</li>
+                <li><i class="fas fa-check-circle"></i> <strong>Precision & Clarity:</strong> Exact terminology, unambiguous statements, and logical flow.</li>
+                <li><i class="fas fa-check-circle"></i> <strong>Structure & Organization:</strong> Introduction, body paragraphs (with topic sentences), and conclusion. Clear headings/subheadings where appropriate.</li>
+                <li><i class="fas fa-check-circle"></i> <strong>Evidence-based reasoning:</strong> Claims supported by data, quotations, or citations from reputable sources.</li>
+                <li><i class="fas fa-check-circle"></i> <strong>Hedging language:</strong> Cautious tone ("suggests", "indicates", "it is possible") to avoid overgeneralisation.</li>
+                <li><i class="fas fa-check-circle"></i> <strong>Referencing:</strong> Consistent citation style (APA, MLA, Harvard, or as required by Tanzanian institutions).</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- EXAMPLES OF ACADEMIC WRITINGS (types) -->
+    <div class="card" style="margin-bottom: 2rem;">
+        <h2><i class="fas fa-scroll"></i> Examples of Academic Writings</h2>
+        <div style="display: flex; flex-wrap: wrap; gap: 1.2rem; margin-top: 0.5rem;">
+            <div style="flex:1; min-width: 180px; background: #f9fef5; border-radius: 1rem; padding: 1rem;">
+                <i class="fas fa-file-alt" style="font-size: 2rem; color:#2b7e2b;"></i>
+                <h3>Essay</h3>
+                <p>Argumentative, expository, or analytical essays on topics like "The impact of climate change on agriculture in Tanzania".</p>
+            </div>
+            <div style="flex:1; min-width: 180px; background: #f9fef5; border-radius: 1rem; padding: 1rem;">
+                <i class="fas fa-chart-line" style="font-size: 2rem; color:#2b7e2b;"></i>
+                <h3>Research Paper</h3>
+                <p>Extended study with methodology, literature review, findings, and discussion (e.g., "Effects of free education policy on secondary school retention").</p>
+            </div>
+            <div style="flex:1; min-width: 180px; background: #f9fef5; border-radius: 1rem; padding: 1rem;">
+                <i class="fas fa-microscope" style="font-size: 2rem; color:#2b7e2b;"></i>
+                <h3>Lab Report</h3>
+                <p>Structured scientific writing: objective, method, results, analysis (common in sciences).</p>
+            </div>
+            <div style="flex:1; min-width: 180px; background: #f9fef5; border-radius: 1rem; padding: 1rem;">
+                <i class="fas fa-book" style="font-size: 2rem; color:#2b7e2b;"></i>
+                <h3>Literature Review</h3>
+                <p>Critical synthesis of existing scholarship on a topic, highlighting gaps.</p>
+            </div>
+            <div style="flex:1; min-width: 180px; background: #f9fef5; border-radius: 1rem; padding: 1rem;">
+                <i class="fas fa-newspaper" style="font-size: 2rem; color:#2b7e2b;"></i>
+                <h3>Case Study Analysis</h3>
+                <p>Examining real-world scenarios (business, law, medicine) using theoretical frameworks.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- FORMAT EXAMPLE: a complete academic writing format (sample excerpt) -->
+    <div class="card">
+        <h2><i class="fas fa-format"></i> Formal Structure: Academic Essay Format</h2>
+        <p>Below is a standard template for an argumentative academic essay — a common task in Tanzanian advanced level and ASCEE examinations. The format aligns with university expectations.</p>
+        <div class="format-example" id="formatSample">
+            <div class="format-title">📄 The Role of Renewable Energy in Tanzania's Industrial Development</div>
+            <div class="paper-meta"><strong>Student:</strong> A. Mohamed | <strong>Course:</strong> Advanced English | <strong>Date:</strong> 15th May 2026</div>
+            
+            <p><strong>1. Introduction</strong><br>
+            Tanzania aims to become a middle-income economy by 2050, driven by industrialisation. However, reliance on hydroelectric and fossil fuels exposes the nation to volatility and climate shocks. This essay argues that investing in solar, wind, and geothermal energy is essential for sustainable industrial growth. The discussion first examines current energy challenges, then analyses opportunities, and finally proposes policy recommendations.</p>
+            
+            <p><strong>2. Body Paragraphs</strong><br>
+            <strong>2.1 Energy constraints in Tanzania</strong><br>
+            According to the World Bank (2024), only 43% of Tanzanians have access to electricity, and industries face frequent rationing. Hydropower contributes over 50% of generation, yet droughts reduce output (URT, 2023). Consequently, manufacturers rely on expensive diesel generators, raising production costs. <br>
+            <strong>2.2 Potential of renewables</strong><br>
+            Tanzania possesses abundant solar irradiation (4–6 kWh/m²/day) and viable wind corridors in the central region. Geothermal prospects in the Rift Valley remain underexploited. Studies (Mwita & Juma, 2025) indicate that solar mini-grids could power rural industrial clusters, fostering inclusive growth. Additionally, renewables align with the National Energy Policy of 2021, which prioritises diversification.</p>
+            
+            <p><strong>3. Counter-argument & Refutation</strong><br>
+            Critics argue that initial capital for renewables is high; however, over a 10-year period, levelised costs of solar have dropped by 80% globally. Innovative financing (e.g., PPPs) can mitigate fiscal constraints.</p>
+            
+            <p><strong>4. Conclusion</strong><br>
+            In summary, while Tanzania faces energy deficits, a strategic shift to renewables will bolster industrial competitiveness, reduce emissions, and improve energy security. Policymakers must offer tax incentives, strengthen local technical training, and encourage private investment.</p>
+            
+            <p><strong>References (sample)</strong><br>
+            - Mwita, P. & Juma, S. (2025). Renewable energy potential in East Africa. Dar es Salaam University Press.<br>
+            - United Republic of Tanzania (2023). National energy statistics report. Ministry of Energy.<br>
+            - World Bank (2024). Tanzania economic update: powering industries.</p>
+        </div>
+        <button class="copy-btn" id="copyFormatBtn"><i class="far fa-copy"></i> Copy format example</button>
+        <p style="font-size:0.8rem; margin-top: 12px;"><i class="fas fa-info-circle"></i> This format demonstrates: Title, Student details, Introduction with thesis, structured body (subtopics), counter-argument, conclusion, and references. Essential for ASCEE writing tasks.</p>
+    </div>
+
+    <!-- TEN ASCEE-STYLE COMPETENCE QUESTIONS -->
+    <div class="questions-section" id="ascee-questions">
+        <h2><i class="fas fa-question-circle"></i> Ten ASCEE Competence-Based Questions</h2>
+        <p style="margin-bottom: 1rem;">Based on the <strong>Advanced Secondary Certificate Examination (ASCE)</strong> pattern — these items assess academic writing, critical thinking, and research skills.</p>
+        
+        <div class="question-item">
+            <span class="question-number">1</span>
+            <span class="question-text">Define academic writing and distinguish it from creative writing using three concrete differences.</span>
+            <div class="question-hint"><i class="fas fa-lightbulb"></i> Hint: Focus on purpose, tone, structure, and use of evidence.</div>
+        </div>
+        <div class="question-item">
+            <span class="question-number">2</span>
+            <span class="question-text">Identify and explain four essential features of academic writing that a Tanzanian university student must demonstrate in a research proposal.</span>
+            <div class="question-hint"><i class="fas fa-lightbulb"></i> Think about formality, objectivity, referencing, and logical organisation.</div>
+        </div>
+        <div class="question-item">
+            <span class="question-number">3</span>
+            <span class="question-text">Rewrite the following informal sentence into an academic style: <em>"The researchers totally think that climate change really hurts maize farming in Manyara region, and it's obvious."</em></span>
+            <div class="question-hint"><i class="fas fa-lightbulb"></i> Use cautious language, remove intensifiers, and keep third-person.</div>
+        </div>
+        <div class="question-item">
+            <span class="question-number">4</span>
+            <span class="question-text">Explain why referencing (citations and bibliography) is critical in academic writing. Provide two consequences of plagiarism.</span>
+            <div class="question-hint"><i class="fas fa-lightbulb"></i> Refer to intellectual honesty, credibility, and academic penalties.</div>
+        </div>
+        <div class="question-item">
+            <span class="question-number">5</span>
+            <span class="question-text">You are asked to write a 1000-word argumentative essay on <em>"Should Tanzanian secondary schools adopt fully digital learning?"</em> Outline the structure including at least three main arguments and a counter-argument.</span>
+            <div class="question-hint"><i class="fas fa-lightbulb"></i> Provide introduction, 3 supporting points, one rebuttal, conclusion.</div>
+        </div>
+        <div class="question-item">
+            <span class="question-number">6</span>
+            <span class="question-text">Critically evaluate the following thesis statement: <em>"This paper will talk about poverty in Tanzania."</em> Revise it to become a strong, arguable academic thesis.</span>
+            <div class="question-hint"><i class="fas fa-lightbulb"></i> A strong thesis is specific, debatable, and includes a direction.</div>
+        </div>
+        <div class="question-item">
+            <span class="question-number">7</span>
+            <span class="question-text">Describe three methods of integrating evidence (quotations, paraphrasing, and summarising) into academic writing. Give one example for each.</span>
+            <div class="question-hint"><i class="fas fa-lightbulb"></i> Use signal phrases and correct citation.</div>
+        </div>
+        <div class="question-item">
+            <span class="question-number">8</span>
+            <span class="question-text">Read the following extract: <em>"Since the introduction of fee-free education, enrollment in Tanzanian secondary schools increased by 32% between 2016 and 2024 (MoEST, 2025). However, teacher-student ratios remain high in rural areas."</em> Identify the hedging expression and explain its function.</span>
+            <div class="question-hint"><i class="fas fa-lightbulb"></i> Look for cautious language regarding the 'remain' claim.</div>
+        </div>
+        <div class="question-item">
+            <span class="question-number">9</span>
+            <span class="question-text">Design a concise outline for a literature review on the topic: "The impact of mobile money services on small-scale trade in Dar es Salaam." Include at least three thematic sections.</span>
+            <div class="question-hint"><i class="fas fa-lightbulb"></i> Thematic structure: e.g., adoption patterns, economic benefits, challenges.</div>
+        </div>
+        <div class="question-item">
+            <span class="question-number">10</span>
+            <span class="question-text">Imagine you completed a study on "Challenges facing Form Six students in academic writing." Write a 150-word abstract summarising the research problem, methods, findings, and conclusion.</span>
+            <div class="question-hint"><i class="fas fa-lightbulb"></i> Abstract must be clear, structured, and concise (150 words).</div>
+        </div>
+        <p style="margin-top: 1rem; font-style:italic;"><i class="fas fa-star-of-life"></i> These questions reflect competence-based assessment: application, analysis, and creation — key domains in ASCE (Advanced Certificate of Secondary Education Examination).</p>
+    </div>
+
+    <hr>
+    <footer>
+        <i class="fas fa-chalkboard-user"></i> Advanced Academic Writing Resource for Tanzanian Students | Aligned with NECTA/ASCEE standards<br>
+        Prepare with confidence — understand definitions, master features, study real formats & practice competency questions.
+    </footer>
+</div>
+
+<script>
+    // simple copy functionality for the format example
+    const copyBtn = document.getElementById('copyFormatBtn');
+    const formatElement = document.getElementById('formatSample');
+
+    copyBtn.addEventListener('click', async () => {
+        try {
+            // Get plain text from format sample div but we want to preserve structure as rich text? We'll take innerText or HTML?
+            // For better UX we copy the plain text representation for pasting into documents.
+            let textToCopy = "";
+            if (formatElement) {
+                // clone to avoid messing UI, we extract plain text with formatting lines
+                textToCopy = formatElement.innerText; // gives plain text well structured
+            } else {
+                textToCopy = "Sample academic format not found.";
+            }
+            await navigator.clipboard.writeText(textToCopy);
+            // provide visual feedback
+            const originalText = copyBtn.innerHTML;
+            copyBtn.innerHTML = '<i class="fas fa-check"></i> Copied!';
+            setTimeout(() => {
+                copyBtn.innerHTML = originalText;
+            }, 2000);
+        } catch (err) {
+            copyBtn.innerHTML = '<i class="fas fa-times"></i> Error';
+            setTimeout(() => {
+                copyBtn.innerHTML = '<i class="far fa-copy"></i> Copy format example';
+            }, 1500);
+        }
+    });
+</script>
+</body>
+</html>
